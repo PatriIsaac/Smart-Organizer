@@ -1,0 +1,30 @@
+# Compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pyinstaller
+build/
+dist/
+*.spec
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Base de datos
+*.sqlite3
+*.db
+# Si deseas que la configuración inicial se comparta pero no el historial, comenta la línea de abajo y maneja la DB vacía.
+database/smart_organizer.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db

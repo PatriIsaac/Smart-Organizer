@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Organizer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript" src="/eel.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Column 1: App Sidebar (Icons only) -->
+    <div class="app-sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-cube"></i>
+        </div>
+        <nav>
+            <button class="nav-btn active" data-target="dashboard" title="Dashboard">
+                <i class="fa-solid fa-house"></i>
+            </button>
+            <button class="nav-btn" data-target="organizer" title="Organizador Automático">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </button>
+            <button class="nav-btn" data-target="history" title="Historial">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+            </button>
+            <button class="nav-btn" data-target="settings" title="Ajustes">
+                <i class="fa-solid fa-gear"></i>
+            </button>
+        </nav>
+    </div>
+    
+    <!-- Column 2: Navigation Sidebar (Tree view) -->
+    <div class="nav-sidebar">
+        <div class="nav-header">
+            <h3>Knowledge Base</h3>
+            <div>
+                <button class="icon-btn" id="btn-scan" title="Escanear Nueva Carpeta"><i class="fa-solid fa-plus"></i></button>
+            </div>
+        </div>
+        <div class="nav-tabs">
+            <button class="tab-btn active" data-tab="folders">Folders</button>
+            <button class="tab-btn" data-tab="tags">Tags</button>
+        </div>
+        <div class="tree-container" id="tree-container">
+            <p style="color:var(--text-muted); font-size:14px; text-align:center; margin-top:20px;">Escanea una carpeta para comenzar.</p>
+        </div>
+        <div class="tags-container" id="tags-container" style="display:none; padding: 10px; overflow-y:auto; flex:1;">
+            <p style="color:var(--text-muted); font-size:14px; text-align:center; margin-top:20px;">Escanea una carpeta para ver sus etiquetas.</p>
+        </div>
+    </div>
+    
+    <!-- Column 3: Main Content -->
+    <div class="main-content">
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="view-section active">
+            <div class="main-header">
+                <h2 id="current-folder-title" class="glitch-text">General Knowledge</h2>
+            </div>
+            
+            <div class="content-body">
+                <h3 class="section-title">Folders</h3>
+                <div class="folders-grid" id="folders-grid">
+                    <p style="color:var(--text-muted); font-size:14px;">Selecciona una carpeta en el menú izquierdo.</p>
+                </div>
+                
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <div style="display:flex; align-items:center; gap: 15px; flex-wrap: wrap;">
+                        <h3 class="section-title" style="margin-bottom:0;">Files</h3>
+                        <div style="position:relative;">
+                            <i class="fa-solid fa-magnifying-glass" style="position:absolute; left:10px; top:50%; transform:translateY(-50%); color:var(--text-muted); font-size:12px;"></i>
+                            <input type="text" id="file-search-input" class="text-input" placeholder="Buscar archivo..." style="padding-left:30px; width:200px; padding-top:6px; padding-bottom:6px;">
+                        </div>
+                        <div id="ext-filters-container" style="display:flex; gap:8px; flex-wrap:wrap; margin-left: 10px;">
+                            <!-- Botones de filtro de extensión generados por JS -->
+                        </div>
+                    </div>
+                    <div class="view-toggle">
+                        <button class="btn-icon active" id="btn-view-list" title="Vista de Lista"><i class="fa-solid fa-list"></i></button>
+                        <button class="btn-icon" id="btn-view-grid" title="Vista de Cuadrícula"><i class="fa-solid fa-border-all"></i></button>
+                    </div>
+                </div>
+                
+                <div class="files-table-container" id="view-list-container">
+                    <table class="files-table" id="files-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Category / Type</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Dynamic File rows go here -->
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="files-grid" id="view-grid-container" style="display: none;">
+                    <p style="color:var(--text-muted); font-size:14px; grid-column: 1 / -1; text-align:center;">No hay archivos sueltos aquí.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Organizer Section -->
+        <section id="organizer" class="view-section">
+            <div class="main-header">
+                <h2 class="glitch-text">Organizador Automático</h2>
+            </div>
+            <div class="content-body">
+                <div class="card" style="margin-bottom: 20px;">
+                    <div style="display: flex; gap: 20px; align-items: center; margin-bottom: 20px;">
+                        <button id="btn-org-select" class="btn-primary"><i class="fa-solid fa-folder-open"></i> Seleccionar Carpeta</button>
+                        <span id="org-path" style="color: var(--text-muted); font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 300px;">Ninguna carpeta seleccionada</span>
+                        <button id="btn-org-execute" class="btn-primary" style="margin-left: auto;" disabled>Confirmar (0 archivos)</button>
+                    </div>
+                    <div style="display: flex; gap: 20px;">
+                        <label><input type="checkbox" id="org-recursive" checked> Incluir subcarpetas</label>
+                        <label><input type="checkbox" id="org-inplace"> Organizar in situ</label>
+                    </div>
+                </div>
+                
+                <div class="files-table-container">
+                    <div style="display: flex; gap: 10px; margin-bottom: 15px; padding: 15px 20px 0 20px;">
+                        <button id="btn-org-all" class="btn-secondary" disabled>Seleccionar Todos</button>
+                        <button id="btn-org-none" class="btn-secondary" disabled>Seleccionar Ninguno</button>
+                    </div>
+                    <table class="files-table" id="org-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 40%">Archivo</th>
+                                <th style="width: 20%">Acción</th>
+                                <th style="width: 40%">Destino</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td colspan="3" style="text-align:center; color:var(--text-muted);">Selecciona una carpeta arriba para generar la vista previa.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        
+        <!-- History Section -->
+        <section id="history" class="view-section">
+            <div class="main-header">
+                <h2 class="glitch-text">Historial de Operaciones</h2>
+                <div style="margin-left:auto; display:flex; gap:10px;">
+                    <button id="btn-hist-undo-selected" class="btn-primary" disabled><i class="fa-solid fa-rotate-left"></i> Deshacer Sel.</button>
+                    <button id="btn-hist-refresh" class="btn-secondary"><i class="fa-solid fa-rotate-right"></i></button>
+                    <button id="btn-hist-clear" class="btn-danger"><i class="fa-solid fa-trash"></i> Limpiar Todo</button>
+                </div>
+            </div>
+            <div class="content-body">
+                <div class="files-table-container">
+                    <table class="files-table" id="hist-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 40px;"><input type="checkbox" id="hist-select-all"></th>
+                                <th>Fecha y Hora</th>
+                                <th>Archivo</th>
+                                <th>Destino</th>
+                                <th>Revertir</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td colspan="5" style="text-align:center; color:var(--text-muted);">Cargando...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Settings Section -->
+        <section id="settings" class="view-section">
+            <div class="main-header">
+                <h2 class="glitch-text">Reglas de Organización</h2>
+            </div>
+            <div class="content-body">
+                <div class="card" style="margin-bottom: 30px;">
+                    <h3 class="section-title" id="rule-form-title">Nueva Regla Personalizada</h3>
+                    <input type="hidden" id="edit-rule-id" value="">
+                    <div style="display: flex; gap: 15px; align-items: flex-start; flex-wrap: wrap;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <label style="color:var(--accent-neon); font-size:12px; font-family:var(--tech-font); display:block; margin-bottom:5px;">Nombre de Carpeta Destino</label>
+                            <input type="text" id="rule-folder-name" class="text-input" placeholder="Ej: Mis Documentos">
+                        </div>
+                        <div style="flex: 2; min-width: 300px;">
+                            <label style="color:var(--accent-neon); font-size:12px; font-family:var(--tech-font); display:block; margin-bottom:5px;">Extensiones</label>
+                            <div style="display: flex; gap: 10px;">
+                                <input type="text" id="rule-ext-input" class="text-input" placeholder="Ej: pdf" style="width: 150px;" autocomplete="off">
+                                <button id="btn-add-ext" class="btn-secondary" style="padding: 8px 15px;" title="Añadir extensión a la lista"><i class="fa-solid fa-plus"></i> Añadir</button>
+                            </div>
+                            <div id="ext-badges-container" style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; min-height: 24px;">
+                                <!-- Badges go here -->
+                            </div>
+                        </div>
+                        <div style="flex: 1; min-width: 200px;">
+                            <label style="color:var(--accent-neon); font-size:12px; font-family:var(--tech-font); display:block; margin-bottom:5px;">Contiene texto (Opcional)</label>
+                            <input type="text" id="rule-contains-input" class="text-input" placeholder="Ej: ABC-" title="El archivo debe contener este texto en su nombre">
+                        </div>
+                        <div style="display: flex; gap: 10px; align-self: flex-end; margin-top: 10px; margin-left: auto;">
+                            <button id="btn-cancel-edit" class="btn-secondary" style="display:none;"><i class="fa-solid fa-xmark"></i> Cancelar</button>
+                            <button id="btn-add-rule" class="btn-primary"><i class="fa-solid fa-check"></i> <span id="btn-add-rule-text">Guardar Regla</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="files-table-container">
+                    <table class="files-table" id="settings-table">
+                        <thead>
+                            <tr>
+                                <th>Carpeta Destino</th>
+                                <th>Extensiones</th>
+                                <th style="width: 90px; text-align:center;">Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td colspan="3" style="text-align:center; color:var(--text-muted);">Cargando reglas...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- GLOBAL HUD LOADER (SCI-FI) -->
+    <div id="global-loader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text" id="global-loader-text">PROCESANDO...</div>
+    </div>
+
+    <!-- TOAST CONTAINER -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- CUSTOM CONFIRM MODAL -->
+    <div id="custom-modal-overlay" class="custom-modal-overlay">
+        <div class="custom-modal">
+            <div class="modal-header">
+                <i class="fa-solid fa-triangle-exclamation" style="color:var(--accent-neon); margin-right:10px;"></i> 
+                CONFIRMACIÓN REQUERIDA
+            </div>
+            <div id="custom-modal-message" class="modal-body">
+                ¿Estás seguro de continuar con esta acción?
+            </div>
+            <div class="modal-footer">
+                <button id="modal-btn-cancel" class="btn-secondary">CANCELAR</button>
+                <button id="modal-btn-confirm" class="btn-primary">CONFIRMAR</button>
+            </div>
+        </div>
+    </div>
+    <!-- WELCOME HUD MODAL -->
+    <div id="welcome-modal-overlay" class="custom-modal-overlay">
+        <div class="welcome-modal">
+            <div class="hud-decoration top-right"></div>
+            <div class="hud-decoration bottom-right"></div>
+            <div class="modal-header" style="justify-content: center; font-size: 20px; text-shadow: 0 0 10px var(--accent-neon); margin-bottom: 20px;">
+                <i class="fa-solid fa-microchip"></i> INICIANDO SMART ORGANIZER
+            </div>
+            <div class="modal-body" style="text-align: center; font-size: 15px; color: #a0d4ff;">
+                <p style="margin-bottom: 15px;">Bienvenido a tu nuevo centro de comando de archivos. Esta herramienta utiliza un motor de clasificación avanzado para mantener tu Knowledge Base en perfecto orden.</p>
+                <p style="margin-bottom: 15px;"><strong>CÓMO FUNCIONA:</strong></p>
+                <ul style="text-align: left; margin: 0 auto 20px auto; display: inline-block; list-style: none; padding: 0; color: #fff;">
+                    <li style="margin-bottom: 10px;"><i class="fa-solid fa-folder-tree" style="color:var(--accent-neon); margin-right:8px;"></i> 1. Crea <b>Reglas de Organización</b> en Ajustes.</li>
+                    <li style="margin-bottom: 10px;"><i class="fa-solid fa-radar" style="color:var(--accent-neon); margin-right:8px;"></i> 2. Ve a Inicio y <b>Escanea la carpeta</b> que deseas limpiar.</li>
+                    <li style="margin-bottom: 10px;"><i class="fa-solid fa-wand-magic-sparkles" style="color:var(--accent-neon); margin-right:8px;"></i> 3. Selecciona los archivos y presiona <b>Confirmar</b>.</li>
+                </ul>
+                <p style="font-size: 12px; color: var(--text-muted);">* Todo movimiento puede ser revertido en la pestaña Historial.</p>
+            </div>
+            <div class="modal-footer" style="justify-content: center; margin-top: 25px;">
+                <button id="btn-close-welcome" class="btn-primary" style="padding: 10px 40px; font-size: 16px;">INICIAR SISTEMA</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

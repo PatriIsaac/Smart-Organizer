@@ -1,0 +1,120 @@
+2026-07-19 03:46:15,482 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 03:46:16,500 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 03:46:37,872 - root - INFO - Smart Organizer cerrado.
+2026-07-19 03:48:46,616 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 03:48:47,163 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 03:50:37,388 - root - INFO - Smart Organizer cerrado.
+2026-07-19 03:51:13,296 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 03:51:13,804 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 03:51:30,544 - root - INFO - Smart Organizer cerrado.
+2026-07-19 03:54:09,110 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 03:54:09,600 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 03:54:13,529 - root - INFO - Smart Organizer cerrado.
+2026-07-19 03:57:33,253 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 03:57:33,671 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 03:57:37,986 - root - INFO - Smart Organizer cerrado.
+2026-07-19 03:58:29,186 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 03:58:30,874 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 04:00:17,027 - root - INFO - Smart Organizer cerrado.
+2026-07-19 04:03:35,134 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 04:03:35,862 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 04:06:28,580 - root - INFO - Smart Organizer cerrado.
+2026-07-19 04:08:14,234 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 04:08:14,826 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 04:12:37,636 - root - INFO - Smart Organizer cerrado.
+2026-07-19 04:12:43,699 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 04:12:44,367 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 04:13:36,456 - core.organizer - INFO - Directorio creado: C:\Users\tck_j\Documents\SmartOrganizer\Documentos
+2026-07-19 04:13:37,249 - core.organizer - INFO - Directorio creado: C:\Users\tck_j\Documents\SmartOrganizer\Imágenes
+2026-07-19 04:14:06,342 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\Patrick Mayta Meneses_chaka.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Patrick Mayta Meneses_chaka.png
+2026-07-19 04:14:07,532 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Patrick Mayta Meneses_chaka.png -> C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\Patrick Mayta Meneses_chaka.png
+2026-07-19 04:14:08,790 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_PERFIL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png
+2026-07-19 04:14:09,989 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png -> C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_PERFIL.png
+2026-07-19 04:14:11,021 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\Patrick Mayta Meneses_chaka.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Patrick Mayta Meneses_chaka.png
+2026-07-19 04:14:11,928 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Patrick Mayta Meneses_chaka.png -> C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\Patrick Mayta Meneses_chaka.png
+2026-07-19 04:14:29,142 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_FRONTAL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_FRONTAL.png
+2026-07-19 04:14:30,284 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_ATRAS.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_ATRAS.png
+2026-07-19 04:14:31,560 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Documentos\chaka editable.pdf -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\chaka editable.pdf
+2026-07-19 04:14:35,976 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_PERFIL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png
+2026-07-19 04:20:34,221 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_PERFIL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png
+2026-07-19 04:20:35,865 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png -> C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_PERFIL.png
+2026-07-19 04:20:37,481 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_FRONTAL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_FRONTAL.png
+2026-07-19 04:20:39,036 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_ATRAS.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_ATRAS.png
+2026-07-19 04:20:40,863 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Documentos\chaka editable.pdf -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\chaka editable.pdf
+2026-07-19 04:20:42,414 - core.undo - WARNING - No se puede deshacer: El archivo destino ya no existe (C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png)
+2026-07-19 04:20:43,870 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\chaka editable.pdf -> C:\Users\tck_j\Documents\SmartOrganizer\Documentos\chaka editable.pdf
+2026-07-19 04:20:45,423 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_ATRAS.png -> C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_ATRAS.png
+2026-07-19 04:20:47,313 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_FRONTAL.png -> C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_FRONTAL.png
+2026-07-19 04:20:49,194 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\Patrick Mayta Meneses_chaka.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Patrick Mayta Meneses_chaka.png
+2026-07-19 04:20:50,902 - core.undo - WARNING - No se puede deshacer: El archivo destino ya no existe (C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png)
+2026-07-19 04:20:52,365 - core.undo - WARNING - No se puede deshacer: El archivo destino ya no existe (C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png)
+2026-07-19 04:20:59,377 - root - INFO - Smart Organizer cerrado.
+2026-07-19 04:22:23,890 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 04:22:24,434 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 04:26:33,824 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\Patrick Mayta Meneses_chaka.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Patrick Mayta Meneses_chaka.png
+2026-07-19 04:26:47,753 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_PERFIL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png
+2026-07-19 04:26:48,985 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_FRONTAL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_FRONTAL.png
+2026-07-19 04:26:50,479 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_ATRAS.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_ATRAS.png
+2026-07-19 04:26:51,850 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Documentos\chaka editable.pdf -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\chaka editable.pdf
+2026-07-19 04:27:03,957 - root - INFO - Smart Organizer cerrado.
+2026-07-19 04:27:17,621 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 04:27:18,024 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 04:27:40,435 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\Patrick Mayta Meneses_chaka.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Patrick Mayta Meneses_chaka.png
+2026-07-19 04:27:43,226 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_FRONTAL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_FRONTAL.png
+2026-07-19 04:27:44,861 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_ATRAS.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_ATRAS.png
+2026-07-19 04:27:46,372 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_PERFIL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png
+2026-07-19 04:27:47,752 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Documentos\chaka editable.pdf -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\chaka editable.pdf
+2026-07-19 04:27:49,115 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\chaka editable.pdf -> C:\Users\tck_j\Documents\SmartOrganizer\Documentos\chaka editable.pdf
+2026-07-19 04:27:50,498 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_ATRAS.png -> C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_ATRAS.png
+2026-07-19 04:27:51,641 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_FRONTAL.png -> C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_FRONTAL.png
+2026-07-19 04:27:52,641 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png -> C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_PERFIL.png
+2026-07-19 04:27:53,497 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Patrick Mayta Meneses_chaka.png -> C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\Patrick Mayta Meneses_chaka.png
+2026-07-19 04:28:06,318 - root - INFO - Smart Organizer cerrado.
+2026-07-19 04:32:33,194 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 04:32:33,645 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 04:39:15,608 - root - INFO - Smart Organizer cerrado.
+2026-07-19 04:39:26,124 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 04:39:26,546 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 04:39:46,767 - core.organizer - INFO - Directorio creado: C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Documentos
+2026-07-19 04:39:46,966 - core.organizer - INFO - Directorio creado: C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Imágenes
+2026-07-19 04:40:10,011 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Imágenes\Patrick Mayta Meneses_chaka.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Patrick Mayta Meneses_chaka.png
+2026-07-19 04:40:11,460 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Imágenes\CHAKA_PERFIL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png
+2026-07-19 04:40:12,742 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Imágenes\CHAKA_FRONTAL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_FRONTAL.png
+2026-07-19 04:40:13,804 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Imágenes\CHAKA_ATRAS.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_ATRAS.png
+2026-07-19 04:40:14,760 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Documentos\chaka editable.pdf -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\chaka editable.pdf
+2026-07-19 04:43:43,260 - root - INFO - Smart Organizer cerrado.
+2026-07-19 04:44:09,397 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 04:44:09,841 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 04:44:36,336 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Imágenes\Patrick Mayta Meneses_chaka.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Patrick Mayta Meneses_chaka.png
+2026-07-19 04:44:37,705 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Imágenes\CHAKA_PERFIL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_PERFIL.png
+2026-07-19 04:44:39,085 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Imágenes\CHAKA_FRONTAL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_FRONTAL.png
+2026-07-19 04:44:40,509 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Imágenes\CHAKA_ATRAS.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_ATRAS.png
+2026-07-19 04:44:41,734 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\OneDrive\Desktop\chaka terminado\Documentos\chaka editable.pdf -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\chaka editable.pdf
+2026-07-19 04:45:21,994 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_FRONTAL.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_FRONTAL.png
+2026-07-19 04:45:22,831 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Imágenes\CHAKA_ATRAS.png -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\CHAKA_ATRAS.png
+2026-07-19 04:45:23,681 - core.undo - INFO - Deshecho (Mover): C:\Users\tck_j\Documents\SmartOrganizer\Documentos\chaka editable.pdf -> C:\Users\tck_j\OneDrive\Desktop\chaka terminado\chaka editable.pdf
+2026-07-19 04:47:38,571 - root - INFO - Smart Organizer cerrado.
+2026-07-19 04:47:48,356 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 04:47:48,744 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 04:48:22,321 - root - INFO - Smart Organizer cerrado.
+2026-07-19 04:49:49,498 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 04:49:49,924 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 05:00:54,197 - root - INFO - Smart Organizer cerrado.
+2026-07-19 05:01:04,957 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 05:01:05,507 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 05:09:11,423 - root - INFO - Smart Organizer cerrado.
+2026-07-19 05:09:20,822 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 05:09:21,385 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 05:10:50,275 - root - INFO - Smart Organizer cerrado.
+2026-07-19 05:12:39,123 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 05:12:39,566 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 05:12:59,222 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 05:12:59,625 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 05:13:52,903 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 05:13:53,416 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 05:14:35,836 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 05:14:36,228 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 05:22:59,591 - root - INFO - Smart Organizer cerrado.
+2026-07-19 05:23:16,121 - root - INFO - Iniciando Smart Organizer...
+2026-07-19 05:23:16,586 - database.database - INFO - Base de datos inicializada correctamente.
+2026-07-19 05:28:56,067 - root - INFO - Smart Organizer cerrado.
